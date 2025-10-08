@@ -1,0 +1,113 @@
+:root {
+  font-family: Inter, system-ui, Arial, sans-serif
+}
+
+body {
+  margin: 0;
+  background: #f8fafc;
+  color: #111;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 800px;
+  width: 100%;
+  margin: 24px;
+  padding: 20px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.search-bar {
+  margin: 16px 0;
+}
+
+.search-bar input {
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+.q-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 16px 0;
+}
+
+.q-form input,
+.q-form textarea {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+.q-form textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.q-form button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  background: #2563eb;
+  color: #fff;
+  cursor: pointer;
+}
+
+.q-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.q-list li {
+  border-bottom: 1px solid #eee;
+  padding: 8px 0;
+}
+
+.q-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.q-header button {
+  margin-left: 8px;
+  border: none;
+  background: #eee;
+  padding: 4px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.q-answer {
+  margin-top: 8px;
+  padding: 8px;
+  background: #f3f4f6;
+  border-radius: 6px;
+}
+
+.empty {
+  text-align: center;
+  color: #666;
+  padding: 20px;
+}
+
+footer {
+  text-align: center;
+  color: #888;
+  margin-top: 12px;
+  font-size: 13px;
+}
